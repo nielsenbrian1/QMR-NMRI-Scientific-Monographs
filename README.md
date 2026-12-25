@@ -9,37 +9,53 @@
 - Quantum Multiverse Restart (QMR)
 - Nielsen Mitochondrial Research Initiative (NMRI)
 
-## Research Overview
+## Scientific Monographs — Open Access
 
-An interdisciplinary research portfolio exploring artificial intelligence, higher-order metacalibration, neural architectures, computational intelligence, neuroscience, epistemic autonomy, algorithmic governance and consciousness.
+### 1. Information Processing in the Human Brain and Artificial Intelligence Systems
 
-## Scientific Monographs
+Comparative neuroscience, computational intelligence, information processing, machine consciousness and whole-brain emulation.
 
-- Information Processing in the Human Brain and Artificial Intelligence Systems
-- The Political Economy of Corporate Algorithmic Power
-- Metacalibration of Artificial Intelligence Systems
+**Version:** 1.1
 
-## Open Access Publications — Zenodo
+[Read Full Publication on Zenodo](https://doi.org/10.5281/zenodo.25461304)
 
-- [Read publication — DOI 25461304](https://doi.org/10.5281/zenodo.25461304)
-- [Read publication — DOI 25618334](https://doi.org/10.5281/zenodo.25618334)
-- [Read publication — DOI 25618264](https://doi.org/10.5281/zenodo.25618264)
+---
+
+### 2. The Political Economy, Epistemic Architecture and Neuropsychological Foundations of Corporate Algorithmic Power in Advanced Generative Artificial Intelligence Systems
+
+Algorithmic governance, intellectual capital, computational resource allocation, cognitive autonomy and corporate power.
+
+**290 pages | Version 1.0**
+
+[Read Full Publication on Zenodo](https://doi.org/10.5281/zenodo.25618334)
+
+---
+
+### 3. Metacalibration of Artificial Intelligence Systems in Multistage Learning and Parameter Editing
+
+Modeling Error Propagation Across Supervisory Systems, Diagnostic Instruments, and Target Language Models.
+
+**410 pages | Version 1.0**
+
+[Read Full Publication on Zenodo](https://doi.org/10.5281/zenodo.25618264)
+
+---
 
 ## Research Areas
 
 - Artificial Intelligence
-- Higher-Order Weight Engineering
-- Metacalibration and Neural Architectures
+- Metacalibration and Weight Engineering
 - Computational Neuroscience
-- Human and Artificial Intelligence
-- Algorithmic Power and Governance
+- Mechanistic Interpretability
+- Algorithmic Governance
 - Epistemic Autonomy
 - Machine Consciousness
 - Information Processing
-- Quantum Information Theory
 
-## Author
+## Publication Status
 
-Brian Nielsen | Independent Researcher
+Open-access research preprints hosted on Zenodo.
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 © 2026 Brian Nielsen.
